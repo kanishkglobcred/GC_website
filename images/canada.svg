@@ -1,0 +1,34 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_411_2632)">
+<circle cx="20" cy="19.9998" r="20" fill="white"/>
+<g filter="url(#filter0_d_411_2632)">
+<g clip-path="url(#clip1_411_2632)">
+<rect x="4" y="4.00073" width="32" height="32" rx="16" fill="white"/>
+<path d="M20 36.0007C28.8366 36.0007 36 28.8373 36 20.0007C36 11.1642 28.8366 4.00073 20 4.00073C11.1634 4.00073 4 11.1642 4 20.0007C4 28.8373 11.1634 36.0007 20 36.0007Z" fill="white"/>
+<path d="M36.0005 20.0005C36.0005 13.6571 32.309 8.17613 26.957 5.58813L26.957 34.4128C32.309 31.8249 36.0005 26.3439 36.0005 20.0005Z" fill="#D80027"/>
+<path d="M4 20.0005C4 26.3439 7.69156 31.8249 13.0435 34.4129L13.0435 5.58813C7.69156 8.17613 4 13.6571 4 20.0005Z" fill="#D80027"/>
+<path d="M22.7834 22.0876L25.5659 20.6963L24.1747 20.0007V18.6094L21.392 20.0007L22.7834 17.218H21.392L20.0007 15.1311L18.6094 17.218H17.2181L18.6094 20.0007L15.8268 18.6094V20.0007L14.4355 20.6963L17.2181 22.0876L16.5225 23.4789H19.3051V25.5658H20.6964V23.4789H23.479L22.7834 22.0876Z" fill="#D80027"/>
+</g>
+<rect x="3.2" y="3.20073" width="33.6" height="33.6" rx="16.8" stroke="#F7F7F7" stroke-width="1.6"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_411_2632" x="0.256641" y="0.563135" width="40.7117" height="40.7127" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="0.30625" operator="dilate" in="SourceAlpha" result="effect1_dropShadow_411_2632"/>
+<feOffset dx="0.6125" dy="0.91875"/>
+<feGaussianBlur stdDeviation="1.225"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.2 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_411_2632"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_411_2632" result="shape"/>
+</filter>
+<clipPath id="clip0_411_2632">
+<rect width="40" height="40" rx="20" fill="white"/>
+</clipPath>
+<clipPath id="clip1_411_2632">
+<rect x="4" y="4.00073" width="32" height="32" rx="16" fill="white"/>
+</clipPath>
+</defs>
+</svg>
