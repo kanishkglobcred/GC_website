@@ -9,12 +9,7 @@
     <div class="container z-index-1 position-relative">
       <div class="row">
         <div class="col-lg-8 mb-lg-0 mb-5 position-relative">
-          <!-- Background Review Icons -->
-          <div class="position-absolute d-none d-lg-block" style="top: 325px; left: -10px; z-index: 0;">
-             <a href="#success-stories" class="d-block" style="cursor: pointer;">
-                <img src="images/reviewicons.png" alt="Reviews" class="img-fluid" style="max-width: 400px;">
-             </a>
-          </div>
+
 
           <!-- <p data-aos="fade-up" data-aos-duration="1000">
             API Enabled Credit Infrastructure For Your Border-less Movement
@@ -27,7 +22,7 @@
           
           <!-- New Content Box -->
           <div class="row mt-4 mb-5">
-            <div class="col-lg-7">
+            <div class="col-lg-7 position-relative">
                 <div class="p-4 rounded-4 hero-info-box position-relative" style="z-index: 2;">
                     <ul class="text-black list-unstyled mb-0 d-flex flex-column gap-2" style="font-size: 1.1rem;">
                         <li class="d-flex align-items-start gap-2">
@@ -49,6 +44,13 @@
                 <div class="mt-3 text-start position-relative" style="z-index: 2;">
                     <a href="https://www.go.globcred.money/" class="btn btn-warning btn-size-2 px-5 py-3 fw-bold shadow-lg" style="font-size: 1.25rem;">
                         Apply Now
+                    </a>
+                </div>
+
+                <!-- Google Reviews Icon -->
+                <div class="reviews-badge-container mt-4 mt-lg-0">
+                    <a href="#success-stories" class="d-block" style="cursor: pointer;">
+                        <img src="images/reviewicons.png" alt="Reviews" class="img-fluid">
                     </a>
                 </div>
             </div>
@@ -255,7 +257,7 @@
           </div>
 
           <div class="row justify-content-center gx-4" style="--bs-gutter-x: 6rem;">
-            <div class="col-lg-4 col-6 mb-lg-0 mb-4">
+            <div class="col-lg-4 col-12 mb-lg-0 mb-4">
               <div class="text-white bg_gredent d-flex align-items-center justify-content-center gap-0">
                 <img src="images/icons-04_new.png" alt="icon" style="width: 150px;">
                 <div class="text-start">
@@ -265,7 +267,7 @@
               </div>
             </div>
 
-            <div class="col-lg-4 col-6 mb-lg-0 mb-4">
+            <div class="col-lg-4 col-12 mb-lg-0 mb-4">
               <div class="text-white bg_gredent d-flex align-items-center justify-content-center gap-0">
                 <img src="images/icons-05.png" alt="icon" style="width: 150px;">
                 <div class="text-start">
@@ -275,7 +277,7 @@
               </div>
             </div>
 
-            <div class="col-lg-4 col-6 mb-lg-0 mb-4">
+            <div class="col-lg-4 col-12 mb-lg-0 mb-4">
               <div class="text-white bg_gredent d-flex align-items-center justify-content-center gap-0">
                 <img src="images/icons-06.png" alt="icon" style="width: 150px;">
                 <div class="text-start">
@@ -668,6 +670,53 @@
         </div>
       </div>
     </div>
+
+    <div class="container pt-100">
+            <div class="row">
+                <div class="col-lg-12 mx-auto">
+                    <div class="text-center">
+                        <h2 class="heading-text mb-5">Our Growth Featured in Leading Media</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row text-center">
+                <div class="col-lg-4 mb-4">
+                    <div class="media-card">
+                        <div class="media-logo-container">
+                            <img src="images/logos-01.png" alt="Aveka Logo" class="media-logo">
+                        </div>
+                        <p class="px-lg-4">
+                            GlobCred is advancing its AI-led student ecosystem through Aveka, the company's consumer platform designed to support GenZ
+                        </p>
+                        <a href="https://www.tribuneindia.com/news/business/globcred-hits-usd-65m-sanctions-rate-7-countries-expands-ai-platform-for-global-talent/" class="media-link">Read more <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 mb-4">
+                    <div class="media-card">
+                        <div class="media-logo-container">
+                            <img src="images/logos-02.png" alt="Sanctions Rate" class="media-logo">
+                        </div>
+                        <p class="px-lg-4">
+                            GlobCred Hits USD 65M Sanctions Rate, 7 Countries -- Expands AI Platform for Global Talent. GlobCred, a fast-scaling global fintech
+                        </p>
+                        <a href="https://www.business-standard.com/amp/content/press-releases-ani/globcred-hits-usd-65m-sanctions-rate-7-countries-expands-ai-platform-for-global-talent-125120300845_1.html" class="media-link">Read more <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 mb-4">
+                    <div class="media-card">
+                        <div class="media-logo-container">
+                            <img src="images/logos 3.png" alt="Global Fintech" class="media-logo">
+                        </div>
+                        <p class="px-lg-4">
+                            A fast-scaling global fintech headquartered in Dubai with strategic operations across Mumbai, Dubai, and London, is transforming access to international education.
+                        </p>
+                        <a href="https://startupnews.fyi/2025/12/03/globcred-hits-usd-65m-sanctions-rate-7-countries-expands-ai-platform-for-global-talent/" class="media-link">Read more <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
 
     <div class="container pt-100 d-none">
       <!-- Headline -->

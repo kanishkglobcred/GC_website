@@ -1,9 +1,23 @@
 <?php include "./components/head.inc.php"; ?>
+<style>
+  @media screen and (max-width: 768px) {
+    /* Target the first row with mt-5 inside the hero content to shift button and subsequent content down */
+    .video-main-container .col-lg-9 > .row.mt-5:nth-of-type(1) {
+        margin-top: 17.5rem !important;
+        margin-bottom: 0rem !important; /* Reduce space below button / above partnership */
+    }
+    /* Target the second row (partnership section) to reduce spacing */
+    .video-main-container .col-lg-9 > .row.mt-5:nth-of-type(2) {
+        margin-top: 0 !important; /* Reduce top spacing for partnership section */
+        margin-bottom: -60px !important; /* Reduce bottom spacing after logos */
+    }
+  }
+</style>
 
 <?php include "./components/navbar.inc.php"; ?>
 
 <div class="video-main-container full-height position-relative">
-  <div class="page-banner__video-overlay-2" style="top: -6px"></div>
+  <div class="page-banner__video-overlay-2 remit-page-banner" style="top: -6px"></div>
   <div
     class="overlay-text-slider intro-content-absolute text-white z-index-1">
     <div class="container z-index-1 position-relative">
@@ -25,7 +39,7 @@
               <div class="row mt-5">
                 <div class="col-lg-5 mb-lg-0 mb-4">
                   <a href="https://globcred.fairexpay.com/" class="btn btn-warning btn-size-2 w-100">
-                    Send Money Now
+                    <span style="font-weight: bold; font-size: 1.2em;">Send Money Now</span>
                   </a>
                 </div>
               </div>
@@ -69,12 +83,12 @@
       <div class="row justify-content-center">
         <div class="col-lg-4 mb-4">
           <div
-            class="card card-border glass-card-3 position-relative p-lg-4 p-3 rotate-2 add-image h-100">
+            class="card card-border glass-card-3 position-relative p-lg-4 p-3 rotate-2 add-image h-100" style="background-color: rgba(9, 111, 113, 0.08);">
             <div class="effect-radial"></div>
             <div class="card-body">
               <div class="row position-relative">
                 <div class="col-12">
-                  <h3>Save up to ₹30,000</h3>
+                  <h3>Save up to $350</h3>
                   <p class="ft-sm">
                     on forex markups vs. traditional banks
                   </p>
@@ -85,7 +99,7 @@
         </div>
         <div class="col-lg-4 mb-4">
           <div
-            class="card card-border glass-card-3 position-relative p-lg-4 p-3 rotate-2 add-image h-100">
+            class="card card-border glass-card-3 position-relative p-lg-4 p-3 rotate-2 add-image h-100" style="background-color: rgba(254, 198, 79, 0.1);">
             <div class="effect-radial"></div>
             <div class="card-body">
               <div class="row position-relative">
@@ -101,7 +115,7 @@
         </div>
         <div class="col-lg-4 mb-4">
           <div
-            class="card card-border glass-card-3 position-relative p-lg-4 p-3 rotate-2 add-image h-100">
+            class="card card-border glass-card-3 position-relative p-lg-4 p-3 rotate-2 add-image h-100" style="background-color: rgba(9, 111, 113, 0.08);">
             <div class="effect-radial"></div>
             <div class="card-body">
               <div class="row position-relative">
@@ -118,7 +132,7 @@
 
         <div class="col-lg-4 mb-4">
           <div
-            class="card card-border glass-card-3 position-relative p-lg-4 p-3 rotate-2 add-image h-100">
+            class="card card-border glass-card-3 position-relative p-lg-4 p-3 rotate-2 add-image h-100" style="background-color: rgba(254, 198, 79, 0.1);">
             <div class="effect-radial"></div>
             <div class="card-body">
               <div class="row position-relative">
@@ -135,14 +149,14 @@
 
         <div class="col-lg-4 mb-4">
           <div
-            class="card card-border glass-card-3 position-relative p-lg-4 p-3 rotate-2 add-image h-100">
+            class="card card-border glass-card-3 position-relative p-lg-4 p-3 rotate-2 add-image h-100" style="background-color: rgba(9, 111, 113, 0.08);">
             <div class="effect-radial"></div>
             <div class="card-body">
               <div class="row position-relative">
                 <div class="col-12">
-                  <h3>Partners earn up</h3>
+                  <h3>Partners earn upto</h3>
                   <p class="ft-sm">
-                    to 1% commission instantly
+                    1% commission instantly
                   </p>
                 </div>
               </div>
@@ -157,105 +171,105 @@
     <div class="effect-radial"></div>
     <div class="container py-5">
       <div class="row">
-        <div class="col-lg-10 mx-auto">
+        <div class="col-lg-12 mx-auto">
           <div class="text-center">
-            <h2 class="heading-text mb-5">Why Use GlobCred for Cross-border Payments?</h2>
+            <h2 class="heading-text mb-5">Move Money, Safely but Easily</h2>
 
             <div class="row justify-content-center">
-              <div class="col-lg-4 mb-4">
+              <div class="col-lg mb-4">
                 <div
-                  class="card card-border glass-card-3 position-relative p-lg-4 p-3 rotate-2 add-image h-100">
+                  class="card card-border glass-card-3 position-relative p-lg-4 p-3 rotate-2 add-image h-100" style="background-color: rgba(9, 111, 113, 0.08);">
                   <div class="effect-radial"></div>
                   <div class="card-body">
                     <div class="d-flex flex-column h-100">
-                      <h3>Designed for Students & Parents
+                      <h3>Made for Students & Parents
                       </h3>
                       <p class="ft-sm">
-                        Send money for education needs with zero complexity. Whether it's your first university deposit or a monthly expense transfer, we’ve got you covered.
+                        Fees, deposits, monthly support in a few taps.
                       </p>
 
-                      <div class="offer-border">
-                        <img src="images/Track_Finances.png" class="img-fluid object-fit-cover object-position-center w-100 h-100" alt="logo client" />
+                      <div class="mt-auto">
+                        <img src="images/iconsss-01.png" class="img-fluid" style="width: 100px;" alt="flag" />
                       </div>
                     </div>
                   </div>
                 </div>
               </div>
 
-              <div class="col-lg-4 mb-4">
+              <div class="col-lg mb-4">
                 <div
-                  class="card card-border glass-card-3 position-relative p-lg-4 p-3 rotate-2 add-image h-100">
+                  class="card card-border glass-card-3 position-relative p-lg-4 p-3 rotate-2 add-image h-100" style="background-color: rgba(254, 198, 79, 0.1);">
                   <div class="effect-radial"></div>
                   <div class="card-body">
                     <div class="d-flex flex-column h-100">
-                      <h3>Transparent & Best-in-Class FX Rates
+                      <h3>Fair FX
                       </h3>
                       <p class="ft-sm flex-grow-1">
-                        No hidden charges. No inflated exchange rates. Get mid-market pricing, always.
+                        Mid-market rates, zero hidden fees.
                       </p>
 
-                      <div class="offer-border">
-                        <img src="images/Budget.png" class="img-fluid object-fit-cover object-position-center w-100 h-100" alt="logo client" />
+                      <div class="mt-auto">
+                        <img src="images/iconsss-02.png" class="img-fluid" style="width: 100px;" alt="flag" />
                       </div>
                     </div>
                   </div>
                 </div>
               </div>
 
-              <div class="col-lg-4 mb-4">
+              <div class="col-lg mb-4">
                 <div
-                  class="card card-border glass-card-3 position-relative p-lg-4 p-3 rotate-2 add-image h-100">
+                  class="card card-border glass-card-3 position-relative p-lg-4 p-3 rotate-2 add-image h-100" style="background-color: rgba(9, 111, 113, 0.08);">
                   <div class="effect-radial"></div>
                   <div class="card-body">
                     <div class="d-flex flex-column h-100">
-                      <h3>Lightning-Fast Transfers
+                      <h3>Fast
                       </h3>
                       <p class="ft-sm flex-grow-1">
-                        Funds delivered in under 24 hours to most countries. Real-time tracking available.
+                        Most transfers land in under 24 hours with tracking.
                       </p>
 
-                      <div class="offer-border">
-                        <img src="images/Spend.png" class="img-fluid object-fit-cover object-position-center w-100 h-100" alt="logo client" />
+                      <div class="mt-auto">
+                        <img src="images/iconsss-03.png" class="img-fluid" style="width: 100px;" alt="flag" />
                       </div>
                     </div>
                   </div>
                 </div>
               </div>
 
-              <div class="col-lg-4 mb-4">
+              <div class="col-lg mb-4">
                 <div
-                  class="card card-border glass-card-3 position-relative p-lg-4 p-3 rotate-2 add-image h-100">
+                  class="card card-border glass-card-3 position-relative p-lg-4 p-3 rotate-2 add-image h-100" style="background-color: rgba(254, 198, 79, 0.1);">
                   <div class="effect-radial"></div>
                   <div class="card-body">
                     <div class="d-flex flex-column h-100">
-                      <h3>Fully Digital, RBI-Compliant
+                      <h3>All-digital, RBI-compliant
                       </h3>
                       <p class="ft-sm flex-grow-1">
-                        No branch visits, no paperwork. Complete KYC once and start sending.
+                        Online KYC, no branches.
                       </p>
 
-                      <div class="offer-border">
-                        <img src="images/Financial_Education.png" class="img-fluid object-fit-cover object-position-center w-100 h-100" alt="logo client" />
+                      <div class="mt-auto">
+                        <img src="images/iconsss-04.png" class="img-fluid" style="width: 100px;" alt="flag" />
                       </div>
                     </div>
                   </div>
                 </div>
               </div>
 
-              <div class="col-lg-4 mb-4">
+              <div class="col-lg mb-4">
                 <div
-                  class="card card-border glass-card-3 position-relative p-lg-4 p-3 rotate-2 add-image h-100">
+                  class="card card-border glass-card-3 position-relative p-lg-4 p-3 rotate-2 add-image h-100" style="background-color: rgba(9, 111, 113, 0.08);">
                   <div class="effect-radial"></div>
                   <div class="card-body">
                     <div class="d-flex flex-column h-100">
-                      <h3>Multi-Currency Support
+                      <h3>Multi-Currency
                       </h3>
                       <p class="ft-sm flex-grow-1">
-                        Pay directly in USD, CAD, GBP, EUR, AED, SGD, AUD, and more.
+                        USD, CAD, GBP, EUR, AED, SGD, AUD and more.
                       </p>
 
-                      <div class="offer-border">
-                        <img src="images/Investment_1.png" class="img-fluid object-fit-cover object-position-center w-100 h-100" alt="logo client" />
+                      <div class="mt-auto">
+                        <img src="images/iconsss-05.png" class="img-fluid" style="width: 100px;" alt="flag" />
                       </div>
                     </div>
                   </div>
@@ -277,9 +291,9 @@
 
       <div class="row">
         <div class="col-lg-8 mx-auto">
-          <table class="table table-striped">
+          <table class="table table-striped fs-5 fw-bold align-middle">
             <thead>
-              <tr>
+              <tr class="fs-4 fw-bolder">
                 <th>Feature</th>
                 <th>GlobCred</th>
                 <th>Traditional Bank</th>
@@ -288,33 +302,33 @@
             <tbody>
               <tr>
                 <td>Exchange Rates</td>
-                <td>✅ Mid-market</td>
-                <td>❌ Inflated</td>
+                <td><i class="bi bi-check-circle-fill text-success me-2"></i> Mid-market</td>
+                <td><i class="bi bi-x-circle-fill text-danger me-2"></i> Inflated</td>
               </tr>
               <tr>
                 <td>Transfer Speed</td>
-                <td>✅ Same-day to 48 hrs</td>
-                <td>❌ 3–5 days</td>
+                <td><i class="bi bi-check-circle-fill text-success me-2"></i> Same-day to 48 hrs</td>
+                <td><i class="bi bi-x-circle-fill text-danger me-2"></i> 3–5 days</td>
               </tr>
               <tr>
                 <td>Commission</td>
-                <td>✅ Up to 1% for Partners</td>
-                <td>❌ None</td>
+                <td><i class="bi bi-check-circle-fill text-success me-2"></i> Up to 1% for Partners</td>
+                <td><i class="bi bi-x-circle-fill text-danger me-2"></i> None</td>
               </tr>
               <tr>
                 <td>Onboarding</td>
-                <td>✅ Fully Digital</td>
-                <td>❌ Manual & Offline</td>
+                <td><i class="bi bi-check-circle-fill text-success me-2"></i> Fully Digital</td>
+                <td><i class="bi bi-x-circle-fill text-danger me-2"></i> Manual & Offline</td>
               </tr>
               <tr>
                 <td>Compliance</td>
-                <td>✅ 100% RBI/FEMA</td>
-                <td>✅ But Complex</td>
+                <td><i class="bi bi-check-circle-fill text-success me-2"></i> 100% RBI/FEMA</td>
+                <td><i class="bi bi-check-circle-fill text-success me-2"></i> But Complex</td>
               </tr>
               <tr>
                 <td>Customer Support</td>
-                <td>✅ 24x7</td>
-                <td>❌ Limited Hours</td>
+                <td><i class="bi bi-check-circle-fill text-success me-2"></i> 24x7</td>
+                <td><i class="bi bi-x-circle-fill text-danger me-2"></i> Limited Hours</td>
               </tr>
             </tbody>
           </table>
@@ -389,69 +403,96 @@
     </div>
   </section>
 
-  <div class="container">
-    <section class="w-100 card-border overflow-hidden py-5 px-3 px-md-5 position-relative text-white bg-dark-2" style="border: unset;">
-      <div class="container">
-        <div class="row">
-          <div class="col-lg-7">
-            <div class="position-relative z-1">
-              <h3 class="fw-bold display-4">Supported Currencies & Countries
-              </h3>
-              <p class="mt-3 fs-5">Send INR from India to over 50+ countries in currencies like:
-              </p>
-
-              <div class="mt-5 d-flex flex-wrap gap-3">
-                <!-- Country Badge Example -->
-                <div class="bg-white px-3 py-2 rounded-pill d-flex align-items-center">
-                  <img src="images/usa.svg" alt="USA" class="me-2" style="width: 30px; height: 30px;">
-                  <span class="text-uppercase fw-bold text-dark">USD</span>
+  <div class="container-fluid">
+    <section class="w-100 py-5 px-3 px-md-5 position-relative" style="border: unset;">
+      <div class="row">
+          <div class="col-lg-7 mb-4 mb-lg-0">
+             <div class="card card-border overflow-hidden position-relative text-white bg-dark-2 h-100 p-4">
+                <div class="position-relative z-1">
+                  <h2 class="fw-bold display-4">Supported Currencies & Countries
+                  </h2>
+                  <p class="mt-3 fs-5">Send INR from India to over 50+ countries in currencies like:
+                  </p>
+    
+                  <div class="mt-5 d-flex flex-wrap gap-3">
+                    <!-- Country Badge Example -->
+                    <div class="bg-white px-3 py-2 rounded-pill d-flex align-items-center">
+                      <img src="images/usa.svg" alt="USA" class="me-2" style="width: 30px; height: 30px;">
+                      <span class="text-uppercase fw-bold text-dark">USD</span>
+                    </div>
+    
+                    <div class="bg-white px-3 py-2 rounded-pill d-flex align-items-center">
+                      <img src="images/canada.svg" alt="Canada" class="me-2" style="width: 30px; height: 30px;">
+                      <span class="text-uppercase fw-bold text-dark">CAD</span>
+                    </div>
+    
+                    <div class="bg-white px-3 py-2 rounded-pill d-flex align-items-center">
+                      <img src="images/uk.svg" alt="UK" class="me-2" style="width: 30px; height: 30px;">
+                      <span class="text-uppercase fw-bold text-dark">GBP</span>
+                    </div>
+    
+                    <div class="bg-white px-3 py-2 rounded-pill d-flex align-items-center">
+                      <img src="images/round.png" alt="eur" class="me-2" style="width: 30px; height: 30px;">
+                      <span class="text-uppercase fw-bold text-dark">EUR</span>
+                    </div>
+    
+                    <div class="bg-white px-3 py-2 rounded-pill d-flex align-items-center">
+                      <img src="images/united-arab-emirate.png" alt="aed" class="me-2" style="width: 30px; height: 30px;">
+                      <span class="text-uppercase fw-bold text-dark">AED</span>
+                    </div>
+    
+                    <div class="bg-white px-3 py-2 rounded-pill d-flex align-items-center">
+                      <img src="images/australia__1.png" alt="AUD" class="me-2" style="width: 30px; height: 30px;">
+                      <span class="text-uppercase fw-bold text-dark">AUD</span>
+                    </div>
+    
+                    <div class="bg-white px-3 py-2 rounded-pill d-flex align-items-center">
+                      <img src="images/singapore.png" alt="AUD" class="me-2" style="width: 30px; height: 30px;">
+                      <span class="text-uppercase fw-bold text-dark">SGD</span>
+                    </div>
+    
+                    <div class="text-white text-decoration-none border border-white px-3 py-2 rounded-pill d-flex align-items-center bg-opacity-25" style="background-color: rgba(255, 255, 255, 0.2);">
+                      <span class="fw-bold text-uppercase">Many more currencies</span>
+                    </div>
+    
+                  </div>
+    
+                  <p class="mt-4">Serving top student destinations: USA, Canada, UK, Germany, UAE, Australia, Singapore, and beyond.
+                  </p>
                 </div>
-
-                <div class="bg-white px-3 py-2 rounded-pill d-flex align-items-center">
-                  <img src="images/canada.svg" alt="Canada" class="me-2" style="width: 30px; height: 30px;">
-                  <span class="text-uppercase fw-bold text-dark">CAD</span>
-                </div>
-
-                <div class="bg-white px-3 py-2 rounded-pill d-flex align-items-center">
-                  <img src="images/uk.svg" alt="UK" class="me-2" style="width: 30px; height: 30px;">
-                  <span class="text-uppercase fw-bold text-dark">GBP</span>
-                </div>
-
-                <div class="bg-white px-3 py-2 rounded-pill d-flex align-items-center">
-                  <img src="images/round.png" alt="eur" class="me-2" style="width: 30px; height: 30px;">
-                  <span class="text-uppercase fw-bold text-dark">EUR</span>
-                </div>
-
-                <div class="bg-white px-3 py-2 rounded-pill d-flex align-items-center">
-                  <img src="images/united-arab-emirate.png" alt="aed" class="me-2" style="width: 30px; height: 30px;">
-                  <span class="text-uppercase fw-bold text-dark">AED</span>
-                </div>
-
-                <div class="bg-white px-3 py-2 rounded-pill d-flex align-items-center">
-                  <img src="images/australia__1.png" alt="AUD" class="me-2" style="width: 30px; height: 30px;">
-                  <span class="text-uppercase fw-bold text-dark">AUD</span>
-                </div>
-
-                <div class="bg-white px-3 py-2 rounded-pill d-flex align-items-center">
-                  <img src="images/singapore.png" alt="AUD" class="me-2" style="width: 30px; height: 30px;">
-                  <span class="text-uppercase fw-bold text-dark">SGD</span>
-                </div>
-
-                <div class="text-white text-decoration-none border border-white px-3 py-2 rounded-pill d-flex align-items-center bg-opacity-25" style="background-color: rgba(255, 255, 255, 0.2);">
-                  <span class="fw-bold text-uppercase">Many more currencies</span>
-                </div>
-
-              </div>
-
-              <p class="mt-4">Serving top student destinations: USA, Canada, UK, Germany, UAE, Australia, Singapore, and beyond.
-              </p>
-            </div>
+                 <!-- Background Images -->
+                <img src="images/seamless-pay-bg.png" alt="" class="position-absolute start-0 bottom-0 w-100 d-none d-sm-block">
+                <img src="images/mini-seamless-pay-bg.png" alt="" class="position-absolute start-0 bottom-0 w-100 d-block d-sm-none">
+             </div>
           </div>
-        </div>
-
-        <!-- Background Images -->
-        <img src="images/seamless-pay-bg.png" alt="" class="position-absolute start-0 bottom-0 w-100 d-none d-sm-block">
-        <img src="images/mini-seamless-pay-bg.png" alt="" class="position-absolute start-0 bottom-0 w-100 d-block d-sm-none">
+          
+          <div class="col-lg-5">
+              <div class="card card-border bg-dark-2 position-relative p-lg-4 p-3 text-white rotate-1 remove-bg add-image h-100">
+                <div class="effect-radial"></div>
+                <div class="card-body">
+                  <div class="row position-relative">
+                    <div class="col-12 text-center">
+                      <h1 class="text-white fw-bold mb-4 display-4">Get Started Today</h1>
+                      <p class="ft-sm">
+                        Whether you’re sending money for your child’s education or helping hundreds of students do it, GlobCred is your go-to platform for foreign remittance.
+                      </p>
+    
+                      <div class="d-flex align-items-center justify-content-center gap-2 flex-wrap mt-5">
+                        <div class="text-center">
+                          <p>Students & Parents</p>
+                          <a href="https://globcred.fairexpay.com/" class="btn btn-warning btn-size ft-sm">Send Your First Transfer</a>
+                        </div>
+    
+                        <div class="text-center">
+                          <p>Partners & Consultants</p>
+                          <a href="https://www.go.globcred.money/partner-registration" class="btn btn-warning btn-size ft-sm">Start Earning with Us</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+          </div>
       </div>
     </section>
   </div>
@@ -459,10 +500,10 @@
   <section class="info-section pt-100">
     <div class="container">
       <div class="row align-items-end">
-        <div class="col-lg-5 offset-lg-2 order-lg-2 order-2">
+        <div class="col-lg-7 order-lg-2 order-2">
           <div class="position-relative">
             <!-- <img src="images/loan-alert.svg" class="img-fluid transfer-2" alt="waiting for loan"> -->
-            <img src="images/courses-box.png" class="img-fluid object-fit-cover object-position-center w-100 h-100" alt="waiting for loan">
+            <img src="images/new_remit_img.png" class="img-fluid object-fit-cover object-position-center" style="width: 180%; max-width: none; margin-left: -40%;" alt="waiting for loan">
           </div>
         </div>
         <div class="col-lg-5 order-lg-1 order-1 mb-lg-0 mb-4">
@@ -512,7 +553,7 @@
           </div>
 
           <div class="mb-5">
-            <a href="https://globcred.org/partner-with-us" class="btn btn-warning btn-size-2">Join Our Partner Program</a>
+            <a href="https://www.go.globcred.money/partner-registration" class="btn btn-warning btn-size-2">Join Our Partner Program</a>
           </div>
         </div>
       </div>
@@ -641,42 +682,7 @@
     </div>
   </div>
 
-  <div class="info-section pt-100 pb-100" style="margin-top: -10px;">
-    <div class="container">
 
-      <div class="row">
-        <div class="col-lg-6 mx-auto">
-          <div
-            class="card card-border bg-dark-2 position-relative p-lg-4 p-3 text-white rotate-1 remove-bg add-image h-100">
-            <div class="effect-radial"></div>
-            <div class="card-body">
-              <div class="row position-relative">
-                <div class="col-12 text-center">
-                  <h3>Get Started Today</h3>
-                  <p class="ft-sm">
-                    Whether you’re sending money for your child’s education or helping hundreds of students do it—GlobCred is your go-to platform for foreign remittance.
-                  </p>
-
-                  <div class="d-flex align-items-center justify-content-center gap-2 flex-wrap mt-5">
-                    <div class="text-center">
-                      <p>Students & Parents</p>
-                      <a href="https://globcred.fairexpay.com/" class="btn btn-warning btn-size ft-sm">Send Your First Transfer</a>
-                    </div>
-
-                    <div class="text-center">
-                      <p>Partners & Consultants</p>
-                      <a href="https://globcred.org/partner-with-us" class="btn btn-warning btn-size ft-sm">Start Earning with Us</a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
 
 
 </div>

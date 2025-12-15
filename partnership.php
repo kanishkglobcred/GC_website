@@ -1,4 +1,19 @@
 <?php include "./components/head.inc.php"; ?>
+<style>
+  @media screen and (max-width: 768px) {
+    .page-banner__video-overlay-2::before {
+      background-position: center 220px !important; /* Shifts only the image down */
+    }
+    .video-main-container .row.mt-5 {
+        margin-top: 15rem !important; /* Shifts the button row down further */
+        margin-bottom: -120px !important; /* Reduces empty space below the button */
+    }
+    .main-video-view {
+        object-fit: contain !important; /* Ensures whole video is visible */
+        height: auto !important; /* Allows height to adjust naturally */
+    }
+  }
+</style>
 
 <?php include "./components/navbar.inc.php"; ?>
 
@@ -18,13 +33,13 @@
           <div class="row">
             <div class="col-lg-9">
               <p class="hero-para">
-                Subheading: Join 700+ universities and 60+ global lenders powering $72M+ in student education financing. Access tools built for partners who prioritize student success alongside sustainable growth.
+                Join 700+ universities and 60+ global lenders powering $72M+ in student education financing. Access tools built for partners who prioritize student success alongside sustainable growth.
               </p>
 
               <div class="row mt-5">
-                <div class="col-lg-5 mb-lg-0 mb-4">
-                  <a href="https://globcred.org/partner-with-us" class="btn btn-warning btn-size-2 w-100">
-                    Become a partner now
+                <div class="col-lg-6 mb-lg-0 mb-4">
+                  <a href="https://www.go.globcred.money/partner-registration" class="btn btn-warning btn-size-2 w-100">
+                    <span style="font-weight: bold; font-size: 1.2em;">Become a partner now</span>
                   </a>
                 </div>
               </div>
@@ -103,7 +118,7 @@
                         <div class="card-body">
                             <div class="row">
                                 <div class="mb-4 col-lg-4 position-relative">
-                                    <div class="card glass-card-4 position-relative p-3 rotate-1 text-white h-100">
+                                    <div class="card glass-card-4 position-relative p-3 rotate-1 text-white h-100" style="background-color: rgba(9, 111, 113, 0.9);">
                                         <div class="card-body">
                                             <div class="num_box-2 shadow" data-aos="fade-up" data-aos-duration="3000">
                                                 <img src="images/transaction-history-stroke-rounded.svg" class="img-fluid" alt="icon" />
@@ -117,7 +132,7 @@
                                 </div>
 
                                 <div class="mb-4 col-lg-4 position-relative">
-                                    <div class="card glass-card-4 position-relative p-3 rotate-1 text-white h-100">
+                                    <div class="card glass-card-4 position-relative p-3 rotate-1 text-white h-100" style="background-color: rgba(254, 198, 79, 0.8);">
                                         <div class="card-body">
                                             <div class="num_box-2 shadow" data-aos="fade-up" data-aos-duration="3000">
                                                 <img src="images/payment-01-stroke-rounded.svg" class="img-fluid" alt="icon" />
@@ -132,7 +147,7 @@
                                 </div>
 
                                 <div class="mb-4 col-lg-4 position-relative">
-                                    <div class="card glass-card-4 position-relative p-3 rotate-1 text-white h-100">
+                                    <div class="card glass-card-4 position-relative p-3 rotate-1 text-white h-100" style="background-color: rgba(9, 111, 113, 0.9);">
                                         <div class="card-body">
                                             <div class="num_box-2 shadow" data-aos="fade-up" data-aos-duration="3000">
                                                 <img src="images/document-validation-stroke-rounded.svg" class="img-fluid" alt="icon" />
@@ -182,7 +197,7 @@
                         <div class="card-body">
                             <div class="row">
                                 <div class="mb-4 col-lg-3 position-relative">
-                                    <div class="card glass-card-3 position-relative p-3 rotate-1 text-white h-100">
+                                    <div class="card glass-card-3 position-relative p-3 rotate-1 text-white h-100" style="background-color: rgba(9, 111, 113, 0.08);">
                                         <div class="card-body">
                                             <div class="num_box-2 shadow" data-aos="fade-up" data-aos-duration="3000">
                                                 <img src="images/money-receive-01-stroke-rounded.svg" class="img-fluid" alt="icon" />
@@ -194,7 +209,7 @@
                                 </div>
 
                                 <div class="mb-4 col-lg-3 position-relative">
-                                    <div class="card glass-card-3 position-relative p-3 rotate-1 text-white h-100">
+                                    <div class="card glass-card-3 position-relative p-3 rotate-1 text-white h-100" style="background-color: rgba(254, 198, 79, 0.1);">
                                         <div class="card-body">
                                             <div class="num_box-2 shadow" data-aos="fade-up" data-aos-duration="3000">
                                                 <img src="images/wallet-02-stroke-rounded.svg" class="img-fluid" alt="icon" />
@@ -206,10 +221,10 @@
                                 </div>
 
                                 <div class="mb-4 col-lg-3 position-relative">
-                                    <div class="card glass-card-3 position-relative p-3 rotate-1 text-white h-100">
+                                    <div class="card glass-card-3 position-relative p-3 rotate-1 text-white h-100" style="background-color: rgba(9, 111, 113, 0.08);">
                                         <div class="card-body">
                                             <div class="num_box-2 shadow" data-aos="fade-up" data-aos-duration="3000">
-                                                <img src="images/wallet-add-01.svg" class="img-fluid" alt="icon" />
+                                                <img src="images/wallet-add-01-stroke-rounded.svg" class="img-fluid" alt="icon" />
                                             </div>
                                             <h4 class="text-black">Up to $4,300+ in monthly earnings potential 
                                             </h4>
@@ -218,7 +233,7 @@
                                 </div>
 
                                 <div class="mb-4 col-lg-3 position-relative">
-                                    <div class="card glass-card-3 position-relative p-3 rotate-1 text-white h-100">
+                                    <div class="card glass-card-3 position-relative p-3 rotate-1 text-white h-100" style="background-color: rgba(254, 198, 79, 0.1);">
                                         <div class="card-body">
                                             <div class="num_box-2 shadow" data-aos="fade-up" data-aos-duration="3000">
                                                 <img src="images/login-01-stroke-rounded.svg" class="img-fluid" alt="icon" />
@@ -257,7 +272,7 @@
                         <div class="card-body">
                             <div class="row justify-content-center">
                                 <div class="mb-4 col-lg-4 position-relative">
-                                    <div class="card bg-light position-relative p-3 rotate-1 text-white h-100">
+                                    <div class="card position-relative p-3 rotate-1 text-white h-100" style="background-color: rgba(9, 111, 113, 0.08);">
                                         <div class="card-body">
                                             <div class="num_box-2 shadow" data-aos="fade-up" data-aos-duration="3000">
                                                 <img src="images/robot-03.svg" class="img-fluid" alt="icon" />
@@ -271,7 +286,7 @@
                                 </div>
 
                                 <div class="mb-4 col-lg-4 position-relative">
-                                    <div class="card bg-light position-relative p-3 rotate-1 text-white h-100">
+                                    <div class="card position-relative p-3 rotate-1 text-white h-100" style="background-color: rgba(254, 198, 79, 0.1);">
                                         <div class="card-body">
                                             <div class="num_box-2 shadow" data-aos="fade-up" data-aos-duration="3000">
                                                 <img src="images/dashboard-browsing-stroke-rounded.svg" class="img-fluid" alt="icon" />
@@ -286,7 +301,7 @@
                                 </div>
 
                                 <div class="mb-4 col-lg-4 position-relative">
-                                    <div class="card bg-light position-relative p-3 rotate-1 text-white h-100">
+                                    <div class="card position-relative p-3 rotate-1 text-white h-100" style="background-color: rgba(9, 111, 113, 0.08);">
                                         <div class="card-body">
                                             <div class="num_box-2 shadow" data-aos="fade-up" data-aos-duration="3000">
                                                 <img src="images/marketing-stroke-rounded.svg" class="img-fluid" alt="icon" />
@@ -300,7 +315,7 @@
                                 </div>
 
                                 <div class="mb-4 col-lg-4 position-relative">
-                                    <div class="card bg-light position-relative p-3 rotate-1 text-white h-100">
+                                    <div class="card position-relative p-3 rotate-1 text-white h-100" style="background-color: rgba(254, 198, 79, 0.1);">
                                         <div class="card-body">
                                             <div class="num_box-2 shadow" data-aos="fade-up" data-aos-duration="3000">
                                                 <img src="images/cursor-01-stroke-rounded.svg" class="img-fluid" alt="icon" />
@@ -315,7 +330,7 @@
                                 </div>
 
                                 <div class="mb-4 col-lg-4 position-relative">
-                                    <div class="card bg-light position-relative p-3 rotate-1 text-white h-100">
+                                    <div class="card position-relative p-3 rotate-1 text-white h-100" style="background-color: rgba(9, 111, 113, 0.08);">
                                         <div class="card-body">
                                             <div class="num_box-2 shadow" data-aos="fade-up" data-aos-duration="3000">
                                                 <img src="images/sidebar-left-stroke-rounded.svg" class="img-fluid" alt="icon" />

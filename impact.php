@@ -24,6 +24,22 @@
       line-height: 32px;
       font-weight: 600;
     }
+    /* Shift hero image upwards */
+    img[src="images/impact_hero.png"] {
+        bottom: -0px !important;
+    }
+    /* Remove white strip (gap) between sections */
+    .info-section.pt-0 {
+        margin-top: -42px !important;
+    }
+    /* Restore padding for Hero section */
+    .info-section.pt-100.bg-dark-2 {
+        padding-top: 50px !important;
+    }
+    /* Fix overlap with next section */
+    .info-section.bg-dark-2 {
+        margin-bottom: 0px !important;
+    }
   }
 </style>
 
@@ -33,30 +49,32 @@
 
 <div class="main-content">
 
-  <section class="info-section pt-100 bg-dark-2 position-relative">
+  <section class="info-section pt-100 pb-10 bg-dark-2 position-relative">
     <div class="effect-radial"></div>
-    <div class="container position-relative">
+    <div class="container position-relative py-5">
       <div class="row align-items-center">
 
         <div class="col-lg-7 mb-lg-0 mb-4">
           <div class="mb-4">
-            <h1 class="big-text-4 text-white">$72M+ in Education Dreams Funded</h1>
-            <h1 class="big-text-4 text-white">13,000+ Students Across Continents.</h1>
+            <h1 class="big-text-4 text-white">$72M+ in Dreams Funded.</h1>
+            <h1 class="big-text-4 text-white">13,000+ Students Empowered.</h1>
             <h1 class="big-text-4 text-white">One Platform. Global Impact.</h1>
           </div>
-          <p class="hero-para mb-4">At GlobCred, we don’t just help students apply - we help them succeed.
+          <p class="hero-para mb-4">At GlobCred, we don't just help students apply - we help them succeed.
           </p>
 
-          <div class="col-lg-5">
-            <a href="http://www.go.globcred.money/" class="btn btn-warning btn-size-2 w-100">
-              Check Eligibility
-            </a>
+          <div class="row">
+            <div class="col-lg-6">
+              <a href="http://www.go.globcred.money/" class="btn btn-warning btn-size-2 w-100">
+                <span style="font-weight: bold; font-size: 1.2em;">Check Eligibility</span>
+              </a>
+            </div>
           </div>
         </div>
 
         <div class="col-lg-5">
           <div class="position-relative">
-            <img src="images/icon-impact.png" class="img-fluid" alt="waiting for loan">
+            <img src="images/impact_hero.png" class="img-fluid rounded-3" alt="waiting for loan" style="width: 150%; max-width: none; position: relative; left: -80px; bottom: -48px;">
           </div>
         </div>
 
@@ -64,60 +82,78 @@
     </div>
   </section>
 
-  <div class="info-section pt-100 bg-light position-relative">
+   <div class="info-section pt-0 mt-lg-0 mt-4 pb-0 bg-dark-2 position-relative">
     <div class="effect-radial"></div>
     <div class="container py-5">
       <div class="row">
-
-        <div class="col-lg-10 mx-auto">
-          <div class="row">
-            <div class="col-lg-3 col-6 mb-lg-0 mb-4">
-              <div class="text-center">
-                <div class="circle-icon mx-auto mb-4">
-                  <img src="images/collaborate.png" class="img-fluid invert-1" alt="icon" style="height: 66px;" />
-                </div>
-                <h3 class="heading-text mb-1">$<span class="counter" data-count="30">0</span>M+</h3>
-                <p>Loan Sanctioned</p>
+        <div class="col-lg-4 mx-auto text-center position-relative statimg">
+          <img src="images/new_girl.png" alt="logo" style="width: 160%; max-width: none; left: -40%; bottom: -42px;" />
+        </div>
+        <div class="col-lg-8 mx-auto ps-lg-5">
+          <div class="text-center">
+            <h2 class="heading-text text-white mb-3">Trusted by 13,000+ Students</h2>
+            <div class="flag-marquee-container mb-5">
+              <div class="flag-marquee-content">
+                  <!-- Set 1 -->
+                  <img src="images/flag-1.png" class="flag-item" alt="Flag">
+                  <img src="images/flag-2.png" class="flag-item" alt="Flag">
+                  <img src="images/flag-3.png" class="flag-item" alt="Flag">
+                  <img src="images/flag-4.png" class="flag-item" alt="Flag">
+                  <img src="images/flag-5.png" class="flag-item" alt="Flag">
+                  <img src="images/flag-6.png" class="flag-item" alt="Flag">
+                  <img src="images/flag-7.png" class="flag-item" alt="Flag">
+                  <!-- Set 2 (Duplicate for Loop) -->
+                  <img src="images/flag-1.png" class="flag-item" alt="Flag">
+                  <img src="images/flag-2.png" class="flag-item" alt="Flag">
+                  <img src="images/flag-3.png" class="flag-item" alt="Flag">
+                  <img src="images/flag-4.png" class="flag-item" alt="Flag">
+                  <img src="images/flag-5.png" class="flag-item" alt="Flag">
+                  <img src="images/flag-6.png" class="flag-item" alt="Flag">
+                  <img src="images/flag-7.png" class="flag-item" alt="Flag">
               </div>
             </div>
 
-            <div class="col-lg-3 col-6 mb-lg-0 mb-4">
-              <div class="text-center">
-                <div class="circle-icon mx-auto mb-4">
-                  <img src="images/hand.png" class="img-fluid invert-1" alt="icon" style="height: 66px;" />
+            <!-- <button class="btn btn-main-primary btn-size-2">Get started</button> -->
+          </div>
+
+          <div class="row justify-content-center gx-4" style="--bs-gutter-x: 6rem;">
+            <div class="col-lg-4 col-12 mb-lg-0 mb-4">
+              <div class="text-white bg_gredent d-flex align-items-center justify-content-center gap-0">
+                <img src="images/icons-04_new.png" alt="icon" style="width: 150px;">
+                <div class="text-start">
+                   <h3 class="heading-text mb-0 lh-1" style="font-size: 3.5rem !important;">$72M+</h3>
+                   <p class="fw-semibold mb-0 lh-sm">Loan<br>Sanctioned</p>
                 </div>
-                <h3 class="heading-text mb-1"><span class="counter" data-count="700">0</span>+</h3>
-                <p>Partnered Universities </p>
               </div>
             </div>
 
-            <div class="col-lg-3 col-6 mb-lg-0 mb-4">
-              <div class="text-center">
-                <div class="circle-icon mx-auto mb-4">
-                  <img src="images/partnership.png" class="img-fluid invert-1" alt="icon" style="height: 66px;" />
+            <div class="col-lg-4 col-12 mb-lg-0 mb-4">
+              <div class="text-white bg_gredent d-flex align-items-center justify-content-center gap-0">
+                <img src="images/icons-05.png" alt="icon" style="width: 150px;">
+                <div class="text-start">
+                   <h3 class="heading-text mb-0 lh-1" style="font-size: 3.5rem !important;">700+</h3>
+                   <p class="fw-semibold mb-0 lh-sm">Partnered<br>Universities</p>
                 </div>
-                <h3 class="heading-text mb-1"><span class="counter" data-count="60">0</span>+</h3>
-                <p>Global Lenders</p>
               </div>
             </div>
 
-            <div class="col-lg-3 col-6 mb-lg-0 mb-4">
-              <div class="text-center">
-                <div class="circle-icon mx-auto mb-4">
-                  <img src="images/form.png" class="img-fluid invert-1" alt="icon" style="height: 66px;" />
+            <div class="col-lg-4 col-12 mb-lg-0 mb-4">
+              <div class="text-white bg_gredent d-flex align-items-center justify-content-center gap-0">
+                <img src="images/icons-06.png" alt="icon" style="width: 150px;">
+                <div class="text-start">
+                   <h3 class="heading-text mb-0 lh-1" style="font-size: 3.5rem !important;">60+</h3>
+                   <p class="fw-semibold mb-0 lh-sm">Global<br>Lenders</p>
                 </div>
-                <h3 class="heading-text mb-1"><span class="counter" data-count="13">0</span>K+</h3>
-                <p>Students Empowered</p>
               </div>
             </div>
 
           </div>
         </div>
-
       </div>
     </div>
 
   </div>
+
 
   <div class="grid-section pt-100 bg-light">
     <div class="grid-item-1 d-flex align-items-center justify-content-center h-100">
@@ -149,7 +185,7 @@
       </div>
     </div>
 
-    <div class="grid-item-2 add-image-cover" style="background-image: url(./images/image-impact.jpg);"></div>
+    <div class="grid-item-2 add-image-cover" style="background-image: url(./images/image_impact.png);"></div>
   </div>
 
   <div class="testimonial-sect pt-100 pb-100 arrow-circle infopart text-dark">

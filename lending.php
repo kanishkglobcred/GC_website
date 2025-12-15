@@ -1,9 +1,29 @@
 <?php include "./components/head.inc.php"; ?>
+<style>
+  @media screen and (max-width: 768px) {
+    .video-main-container .row.mt-5 {
+        margin-top: 13.25rem !important; /* Shifts the button row down */
+        margin-bottom: -180px !important; /* Reduces space below button */
+    }
+    .page-banner__video-overlay-2.lending-page-banner::before {
+        background-position: center 100px !important; /* Adjust background image position */
+    }
+    .main-content {
+        margin-top: -50px !important; /* Remove white space between hero and next section */
+    }
+    /* Ensure hero container is tall enough or handles overflow */
+    .video-main-container {
+        height: auto !important;
+        min-height: unset !important;
+        padding-bottom: 100px !important;
+    }
+  }
+</style>
 
 <?php include "./components/navbar.inc.php"; ?>
 
 <div class="video-main-container resp_height full-height position-relative">
-  <div class="page-banner__video-overlay-2" style="top: -6px"></div>
+  <div class="page-banner__video-overlay-2 lending-page-banner" style="top: -6px"></div>
   <div
     class="overlay-text-slider intro-content-absolute text-white z-index-1">
     <div class="container z-index-1 position-relative">
@@ -13,7 +33,9 @@
             API Enabled Credit Infrastructure For Your Border-less Movement
           </p> -->
           <h1 class="money-text text-bolder" data-aos="fade-up" data-aos-duration="1000">
-            <span class="d-block">Get Funded For Your Domestic & International Education</span> 
+            <span class="d-block">Get Funded</span> 
+            <span class="d-block">For Your Domestic &</span> 
+            <span class="d-block">International Education</span> 
           </h1>
           <div class="row">
             <div class="col-lg-9">
@@ -22,9 +44,9 @@
               </p>
 
               <div class="row mt-5">
-                <div class="col-lg-5 mb-lg-0 mb-4">
+                <div class="col-lg-6 mb-lg-0 mb-4">
                   <a href="http://www.go.globcred.money/" class="btn btn-warning btn-size-2 w-100">
-                    Get Instant Sanction
+                    <span style="font-weight: bold; font-size: 1.2em;">Get Instant Sanction</span>
                   </a>
                 </div>
               </div>
@@ -87,7 +109,7 @@
                                     <img src="images/commission.png" class="img-fluid h-50px mb-3" alt="digital signature" />
                                 </div>
 
-                                <p class="text-box-size">Attractive Interest Rates: 12–16% p.a.
+                                <p class="text-box-size">Interest Rates Starting from 8% p.a.
                                 </p>
                             </div>
                         </div>
@@ -235,57 +257,78 @@
         </div>
     </section>
 
-    <div class="info-section pt-100 pb-100 bg-dark-2 position-relative">
-        <div class="effect-radial"></div>
-        <div class="container py-5">
-            <div class="row">
-                <div class="col-lg-5">
-                    <div class="text-start">
-                        <h2 class="heading-text mb-3 text-warning">Trusted by 250,000+ Students</h2>
-                        <p class="mb-5 text-white">
-                            Over the years, GlobCred has built a strong foundation of trust, reach, and global partnerships. Our numbers reflect our commitment to making international education and finance accessible to every aspiring student.
-                        </p>
-
-                    </div>
-                </div>
-
-                <div class="col-lg-6 offset-lg-1">
-                    <div class="row">
-                        <div class="col-lg-6 col-6 mb-lg-0 mb-4">
-                            <div class="text-center">
-                                <h3 class="heading-text text-warning">$<span class="counter" data-count="30">0</span>M+</h3>
-                                <p class="text-white">Loan Sanctioned</p>
-                            </div>
-                        </div>
-
-                        <div class="col-lg-6 col-6 mb-lg-0 mb-4">
-                            <div class="text-center">
-                                <h3 class="heading-text text-warning"><span class="counter" data-count="50">0</span>+</h3>
-                                <p class="text-white">Partnered Universities </p>
-                            </div>
-                        </div>
-
-                        <div class="col-lg-6 col-6 mb-lg-0 mb-4">
-                            <div class="text-center">
-                                <h3 class="heading-text text-warning"><span class="counter" data-count="60">0</span>+</h3>
-                                <p class="text-white">Global Lenders</p>
-                            </div>
-                        </div>
-
-                        <div class="col-lg-6 col-6 mb-lg-0 mb-4">
-                            <div class="text-center">
-                                <h3 class="heading-text text-warning"><span class="counter" data-count="10000">0</span>+</h3>
-                                <p class="text-white">Applications Processed</p>
-                            </div>
-                        </div>
-
-                    </div>
-                </div>
-
-            </div>
+    <div class="info-section pt-0 mt-lg-0 mt-4 pb-0 bg-dark-2 position-relative">
+    <div class="effect-radial"></div>
+    <div class="container py-5">
+      <div class="row">
+        <div class="col-lg-4 mx-auto text-center position-relative statimg">
+          <img src="images/new_girl.png" alt="logo" style="width: 160%; max-width: none; left: -40%; bottom: -42px;" />
         </div>
+        <div class="col-lg-8 mx-auto ps-lg-5">
+          <div class="text-center">
+            <h2 class="heading-text text-white mb-3">Trusted by 13,000+ Students</h2>
+            <div class="flag-marquee-container mb-5">
+              <div class="flag-marquee-content">
+                  <!-- Set 1 -->
+                  <img src="images/flag-1.png" class="flag-item" alt="Flag">
+                  <img src="images/flag-2.png" class="flag-item" alt="Flag">
+                  <img src="images/flag-3.png" class="flag-item" alt="Flag">
+                  <img src="images/flag-4.png" class="flag-item" alt="Flag">
+                  <img src="images/flag-5.png" class="flag-item" alt="Flag">
+                  <img src="images/flag-6.png" class="flag-item" alt="Flag">
+                  <img src="images/flag-7.png" class="flag-item" alt="Flag">
+                  <!-- Set 2 (Duplicate for Loop) -->
+                  <img src="images/flag-1.png" class="flag-item" alt="Flag">
+                  <img src="images/flag-2.png" class="flag-item" alt="Flag">
+                  <img src="images/flag-3.png" class="flag-item" alt="Flag">
+                  <img src="images/flag-4.png" class="flag-item" alt="Flag">
+                  <img src="images/flag-5.png" class="flag-item" alt="Flag">
+                  <img src="images/flag-6.png" class="flag-item" alt="Flag">
+                  <img src="images/flag-7.png" class="flag-item" alt="Flag">
+              </div>
+            </div>
 
+            <!-- <button class="btn btn-main-primary btn-size-2">Get started</button> -->
+          </div>
+
+          <div class="row justify-content-center gx-4" style="--bs-gutter-x: 6rem;">
+            <div class="col-lg-4 col-12 mb-lg-0 mb-4">
+              <div class="text-white bg_gredent d-flex align-items-center justify-content-center gap-0">
+                <img src="images/icons-04_new.png" alt="icon" style="width: 150px;">
+                <div class="text-start">
+                   <h3 class="heading-text mb-0 lh-1" style="font-size: 3.5rem !important;">$72M+</h3>
+                   <p class="fw-semibold mb-0 lh-sm">Loan<br>Sanctioned</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-12 mb-lg-0 mb-4">
+              <div class="text-white bg_gredent d-flex align-items-center justify-content-center gap-0">
+                <img src="images/icons-05.png" alt="icon" style="width: 150px;">
+                <div class="text-start">
+                   <h3 class="heading-text mb-0 lh-1" style="font-size: 3.5rem !important;">700+</h3>
+                   <p class="fw-semibold mb-0 lh-sm">Partnered<br>Universities</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-12 mb-lg-0 mb-4">
+              <div class="text-white bg_gredent d-flex align-items-center justify-content-center gap-0">
+                <img src="images/icons-06.png" alt="icon" style="width: 150px;">
+                <div class="text-start">
+                   <h3 class="heading-text mb-0 lh-1" style="font-size: 3.5rem !important;">60+</h3>
+                   <p class="fw-semibold mb-0 lh-sm">Global<br>Lenders</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
     </div>
+
+  </div>
+
 
     <div class="info-section infopart pt-100 pb-100">
 

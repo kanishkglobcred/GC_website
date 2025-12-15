@@ -25,6 +25,13 @@ h6 {
 
 body {
     font-family: "Nunito", sans-serif !important;
+    overflow-x: hidden;
+    width: 100%;
+}
+
+html {
+    overflow-x: hidden;
+    width: 100%;
 }
 
 p {
@@ -93,6 +100,18 @@ p {
     background-size: 60%;
 }
 
+.page-banner__video-overlay-2.remit-page-banner::before {
+    background-image: url("../images/remit_map.png");
+}
+
+.page-banner__video-overlay-2.lending-page-banner::before {
+    background-image: url("../images/about_us_hero2.png");
+}
+
+.page-banner__video-overlay-2.about-us-page-banner::before {
+    background-image: url("../images/About Us.png");
+}
+
 .ft-sm {
     font-size: 18px;
 }
@@ -128,13 +147,7 @@ p {
     border: 2px solid #d3d3d3 !important;
 }
 
-.bg_gredent {
-    /* background: #FEC64F;
-    background: linear-gradient(90deg,rgba(254, 198, 79, 1) 0%, rgba(255, 229, 173, 1) 100%);
-    border-radius: 10px;
-    padding-bottom: 8px; */
 
-}
 
 .logos-container {
     border: 1px solid #fec64f;
@@ -391,6 +404,12 @@ p {
     .info-section {
         margin-top: 56px;
     }
+
+    h2.heading-text {
+        font-size: 1.75rem !important;
+        line-height: 1.1 !important;
+        margin-bottom: 1rem !important;
+    }
 }
 
 .text-warning {
@@ -510,4 +529,136 @@ h2.heading-text {
 /* Navy Blue Text Utility */
 .text-navy {
     color: #042048 !important;
+}
+
+/* Growth Featured Section */
+/* Note: Background handled by .infopart class in HTML */
+
+.media-logo {
+    max-width: 160px;
+    /* 2x original 80px */
+    max-height: 100px;
+    /* 2x original 50px */
+    object-fit: contain;
+    z-index: 1;
+    padding: 2px;
+}
+
+.media-logo-container {
+    height: 110px;
+    /* Fixed height to align text start */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0.5rem;
+}
+
+.media-card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.media-card p {
+    flex-grow: 1;
+    /* Pushes the link to the bottom */
+}
+
+.media-link {
+    color: #042048;
+    /* Navy text */
+    text-decoration: underline;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-top: auto;
+    /* Ensures it stays at the bottom */
+}
+
+.media-link:hover {
+    color: #fec64f;
+}
+
+/* Google Reviews Badge */
+.reviews-badge-container {
+    position: absolute;
+    z-index: 1;
+    /* Behind info box (level 2) */
+    top: 70%;
+    left: 0px;
+    margin-top: 0 !important;
+    padding-top: 50px;
+}
+
+.reviews-badge-container img {
+    max-width: 300px !important;
+    margin-top: 0;
+}
+
+@media (min-width: 992px) {
+    .reviews-badge-container {
+        position: absolute !important;
+        top: 100% !important;
+        left: 0 !important;
+        margin-top: 0px !important;
+        padding-top: 0 !important;
+        z-index: 0;
+    }
+
+    .reviews-badge-container img {
+        max-width: 400px !important;
+        margin-top: -140px;
+        margin-left: -20px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+
+    /* REMOVE WHITE STRIPS: reset margin for the dark section */
+    .info-section.bg-dark-2 {
+        margin-top: 0 !important;
+        margin-bottom: -55px !important;
+        /* Negative margin to remove bottom white strip */
+        padding-top: 0px !important;
+        /* Reduced top padding */
+        padding-bottom: 0px !important;
+        /* Reduced bottom padding */
+    }
+
+    .info-section.mt-4 {
+        margin-top: 0 !important;
+    }
+
+    /* Reduce vertical space for stat rows */
+    .flag-marquee-container+.row .col-lg-4.col-12.mb-4 {
+        margin-bottom: 0px !important;
+        margin-top: 0px !important;
+    }
+
+    /* Fix grouping and alignment of trusted stats */
+    .bg_gredent {
+        display: flex !important;
+        justify-content: flex-start !important;
+        align-items: center !important;
+        width: 250px !important;
+        /* Tighter width to center visually */
+        max-width: 100% !important;
+        margin: 0 auto !important;
+        gap: 15px !important;
+        height: auto !important;
+        /* Allow height to fit content naturally */
+        padding: 5px 0 !important;
+    }
+
+    .bg_gredent img {
+        flex-shrink: 0 !important;
+        width: 60px !important;
+        /* Smaller consistent icon size */
+        height: auto !important;
+        max-height: none !important;
+        max-width: none !important;
+    }
+
+    .bg_gredent .text-start {
+        text-align: left !important;
+    }
 }
