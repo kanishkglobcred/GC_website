@@ -1,6 +1,7 @@
 <?php include "./components/head.inc.php"; ?>
+<?php include "./components/navbar.inc.php"; ?>
 
-<div class="video-main-container full-height position-relative" style="min-height: 100vh;">
+<div class="video-main-container full-height position-relative mt-0" style="min-height: 100vh;">
     <div class="page-banner__video-overlay-2"></div>
     <div
         class="overlay-text-slider intro-content-absolute text-white z-index-1 h-100 pt-custom-100">
@@ -19,12 +20,12 @@
 
                             <div class="row mt-5">
                                 <div class="col-lg-5 col-6 mb-lg-0 mb-4">
-                                    <a href="#" class="btn btn-outline-light btn-size-2 btn-size-2-sm w-100">
+                                    <a href="contact-us.php" class="btn btn-outline-light btn-size-2 btn-size-2-sm w-100">
                                         Contact Support
                                     </a>
                                 </div>
                                 <div class="col-lg-5 col-6">
-                                    <a href="http://www.globcred.money/" class="btn btn-light btn-size-2 btn-size-2-sm w-100">
+                                    <a href="index.php" class="btn btn-light btn-size-2 btn-size-2-sm w-100">
                                         Go back to home
                                     </a>
                                 </div>

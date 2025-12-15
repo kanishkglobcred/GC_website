@@ -38,6 +38,7 @@
                                 <ul class="list-unstyled nav-main-list d-flex flex-column gap-3">
                                     <li><a href="about-us.php" class="text-white text-decoration-none">About us</a></li>
                                     <li><a href="impact.php" class="text-white text-decoration-none">Impact</a></li>
+                                    
                                     <!-- <li><a href="leadership.php" class="text-white text-decoration-none">Leadership</a></li> -->
                                 </ul>
                             </div>
@@ -119,6 +120,9 @@
                 </li> -->
                 <li class="nav-item">
                     <a class="nav-link" href="partnership.php">GlobCred for Partners</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="quick-payment-1.php">Quick Payments</a>
                 </li>
                 <!-- <li class="nav-item">
                     <a class="nav-link" href="impact.php">Impact</a>
