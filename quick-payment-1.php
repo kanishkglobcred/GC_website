@@ -70,13 +70,43 @@
                                 </div>
 
                                 <div class="input-group overflow-hidden rounded-16 mb-3">
-                                    <span class="input-group-text bg-white rounded-16-tb" id="basic-addon1">
-                                        <div class="country-flag">
-                                            <img src="images/india-flag.png" alt="India Flag" class="img-fluid w-100 h-100 object-fit-cover object-position-center" />
+                                    <span class="input-group-text bg-white rounded-16-tb border-end-0 pe-0" id="basic-addon1">
+                                        <div class="country-flag rounded-circle" id="phoneFlag" style="width: 30px; height: 30px;">
+                                            <img src="images/inr.svg" alt="Flag" class="img-fluid w-100 h-100 object-fit-cover object-position-center" />
                                         </div>
                                     </span>
-                                    <input type="text" class="form-control form-control-size border-start-0" placeholder="Phone number" />
+                                    <select class="form-select form-control-size border-start-0 border-end-0 ps-2 bg-white text-dark fw-bold" id="countryCodeSelect" style="max-width: 100px;">
+                                        <option value="+91" data-flag="images/inr.svg">+91 (INR)</option>
+                                        <option value="+234" data-flag="images/ngn.svg">+234 (NGN)</option>
+                                        <option value="+233" data-flag="images/ghs.svg">+233 (GHS)</option>
+                                        <option value="+27" data-flag="images/zar.svg">+27 (ZAR)</option>
+                                        <option value="+254" data-flag="images/ke.svg">+254 (KES)</option>
+                                        <option value="+256" data-flag="images/ug.svg">+256 (UGX)</option>
+                                        <option value="+255" data-flag="images/tz.svg">+255 (TZS)</option>
+                                        <option value="+250" data-flag="images/rw.svg">+250 (RWF)</option>
+                                        <option value="+1" data-flag="images/us.svg">+1 (USD)</option>
+                                        <option value="+237" data-flag="images/xaf.svg">+237 (XAF)</option>
+                                        <option value="+221" data-flag="images/xof.svg">+221 (XOF)</option>
+                                        <option value="+44" data-flag="images/gb.svg">+44 (GBP)</option>
+                                        <option value="+49" data-flag="images/eur.jpg">+49 (EUR)</option>
+                                        <option value="+971" data-flag="images/ae.svg">+971 (AED)</option>
+                                    </select>
+                                    <input type="text" class="form-control form-control-size border-start-0 ps-2" placeholder="Phone number" />
                                 </div>
+                                <script>
+                                    document.addEventListener('DOMContentLoaded', function() {
+                                        const codeSelect = document.getElementById('countryCodeSelect');
+                                        const phoneFlagImg = document.querySelector('#phoneFlag img');
+
+                                        codeSelect.addEventListener('change', function() {
+                                            const selectedOption = this.options[this.selectedIndex];
+                                            const flagPath = selectedOption.getAttribute('data-flag');
+                                            if (flagPath) {
+                                                phoneFlagImg.src = flagPath;
+                                            }
+                                        });
+                                    });
+                                </script>
 
                                 <a href="quick-payment-2.php" class="btn btn-main-primary btn-size-2 w-100">Proceed</a>
                             </div>

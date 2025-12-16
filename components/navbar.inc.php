@@ -1,3 +1,6 @@
+<?php
+$current_page = basename($_SERVER['PHP_SELF']);
+?>
 <nav class="navbar navbar-expand-lg navbar-dark glass-nav-2 fixed-top">
     <div class="container">
         <a class="navbar-brand" href="index.php">
@@ -19,12 +22,12 @@
         <div class="collapse navbar-collapse" id="navbarSupportedContent">
             <ul class="navbar-nav me-auto nav-custom mb-2 mb-lg-0 mt-lg-0 mt-4">
                 <li class="nav-item">
-                    <a class="nav-link active" aria-current="page" href="index.php">Home</a>
+                    <a class="nav-link <?= ($current_page == 'index.php') ? 'active' : '' ?>" aria-current="page" href="index.php">Home</a>
                 </li>
 
                 <li class="nav-item dropdown">
                     <a
-                        class="nav-link dropdown-toggle"
+                        class="nav-link dropdown-toggle <?= in_array($current_page, ['about-us.php', 'impact.php', 'blogs.php']) ? 'active' : '' ?>"
                         href="#"
                         role="button"
                         data-bs-toggle="dropdown"
@@ -38,33 +41,15 @@
                                 <ul class="list-unstyled nav-main-list d-flex flex-column gap-3">
                                     <li><a href="about-us.php" class="text-white text-decoration-none">About us</a></li>
                                     <li><a href="impact.php" class="text-white text-decoration-none">Impact</a></li>
-                                    
-                                    <!-- <li><a href="leadership.php" class="text-white text-decoration-none">Leadership</a></li> -->
+                                    <li><a href="blogs.php" class="text-white text-decoration-none">Blogs</a></li>
                                 </ul>
                             </div>
-                            <!-- <div class="col-lg-7">
-                                <div
-                                    class="card bg-main-primary text-white add-image border-0 d-lg-block d-none"
-                                    style="background-image: url(./images/tnder.png);">
-                                    <div class="card-body">
-                                        <div class="row">
-                                            <div class="col-lg-8 col-9">
-                                                <h3>Access Cross-Border Payment</h3>
-                                                <p class="ft-sm">
-                                                    Send tuition and living expenses overseas with secure and instant transfers.
-                                                </p>
-                                                <a href="#" class="btn btn-light btn-size ft-sm">Pay now</a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div> -->
                         </div>
                     </ul>
                 </li>
                 <li class="nav-item dropdown">
                     <a
-                        class="nav-link dropdown-toggle"
+                        class="nav-link dropdown-toggle <?= in_array($current_page, ['lending.php', 'send-money.php']) ? 'active' : '' ?>"
                         href="#"
                         role="button"
                         data-bs-toggle="dropdown"
@@ -78,58 +63,17 @@
                                 <ul class="list-unstyled nav-main-list d-flex flex-column gap-3">
                                     <li><a href="lending.php" class="text-white text-decoration-none">GlobCred Student Finance</a></li>
                                     <li><a href="send-money.php" class="text-white text-decoration-none">GlobCred Remit</a></li>
-                                    <!-- <li><a href="aveka-ai.php" class="text-white text-decoration-none">Aveka-AI</a></li>
-                                    <li><a href="learn-intern.php" class="text-white text-decoration-none">Learn & Intern</a></li> -->
                                 </ul>
                             </div>
-                            <!-- <div class="col-lg-7">
-                                <div
-                                    class="card bg-main-primary text-white add-image border-0 d-lg-block d-none"
-                                    style="background-image: url(./images/tnder.png);">
-                                    <div class="card-body">
-                                        <div class="row">
-                                            <div class="col-lg-8 col-9">
-                                                <h3>Access Cross-Border Payment</h3>
-                                                <p class="ft-sm">
-                                                    Send tuition and living expenses overseas with secure and instant transfers.
-                                                </p>
-                                                <a href="#" class="btn btn-light btn-size ft-sm">Pay now</a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div> -->
                         </div>
                     </ul>
                 </li>
-                <!-- <li class="nav-item dropdown">
-                    <a
-                        class="nav-link dropdown-toggle"
-                        href="#"
-                        role="button"
-                        data-bs-toggle="dropdown"
-                        aria-expanded="false">
-                        Products
-                    </a>
-
-                    <ul class="dropdown-menu glass-nav border-0 p-4">
-                        <li><a href="lending.php" class="text-white text-decoration-none">GlobCred Finance</a></li>
-                        <li><a href="#" class="text-white text-decoration-none">GlobCred Remit</a></li>
-                        <li><a href="#" class="text-white text-decoration-none">Aveka-AI</a></li>
-                    </ul>
-                </li> -->
                 <li class="nav-item">
-                    <a class="nav-link" href="partnership.php">GlobCred for Partners</a>
+                    <a class="nav-link <?= ($current_page == 'partnership.php') ? 'active' : '' ?>" href="partnership.php">GlobCred for Partners</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link" href="quick-payment-1.php">Quick Payments</a>
+                    <a class="nav-link <?= in_array($current_page, ['quick-payment-1.php', 'quick-payment-2.php', 'quick-payment-3.php']) ? 'active' : '' ?>" href="quick-payment-1.php">Quick Payments</a>
                 </li>
-                <!-- <li class="nav-item">
-                    <a class="nav-link" href="impact.php">Impact</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="learn-intern.php">Learn & Intern</a>
-                </li> -->
             </ul>
 
             <div class="d-flex align-items-center gap-3 nav-custom mt-lg-0 mt-4">
